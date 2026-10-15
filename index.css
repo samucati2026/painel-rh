@@ -319,7 +319,8 @@ button, input, select, textarea {
   min-width: 160px;
 }
 
-.field label {
+.field label,
+.field span {
   font-size: 12px;
   color: var(--text-secondary);
   font-weight: 500;
@@ -327,7 +328,8 @@ button, input, select, textarea {
 
 .field input,
 .field select,
-.field textarea {
+.field textarea,
+.index-card > select {
   border: 1px solid var(--line-strong);
   border-radius: 6px;
   padding: 8px 10px;
@@ -381,6 +383,27 @@ button, input, select, textarea {
   font-weight: 500;
   width: 18px;
   text-align: center;
+}
+
+.setup-screen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 28px;
+}
+
+.setup-panel {
+  width: min(620px, 100%);
+  background: var(--paper-raised);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 28px;
+}
+
+.setup-panel code {
+  color: var(--ink-soft);
+  font-family: var(--font-mono);
+  overflow-wrap: anywhere;
 }
 
 @media (max-width: 760px) {

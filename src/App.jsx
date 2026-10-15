@@ -12,9 +12,6 @@ import { supabaseConfigured } from './lib/supabaseClient.js'
 export default function App() {
   const [activeTab, setActiveTab] = useState('dashboard')
 
-  // Os hooks precisam ser chamados sempre na mesma ordem, então rodam mesmo
-  // sem configuração — mas só fazem alguma coisa quando supabaseConfigured é true
-  // (veja useSupabaseTable.js e supabaseClient.js).
   const employeesTable = useSupabaseTable('employees', 'id', true)
   const timeLogsTable = useSupabaseTable('time_logs', 'date', false)
   const leavesTable = useSupabaseTable('leaves', 'id', false)

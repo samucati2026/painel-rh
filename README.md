@@ -57,7 +57,6 @@ supabase_schema.sql        # script para criar as tabelas no Supabase
 src/
 ├── App.jsx                  # componente raiz, gerencia abas e dados
 ├── main.jsx                  # ponto de entrada React
-├── index.css                  # design system (cores, tipografia, componentes)
 ├── lib/supabaseClient.js       # cliente do Supabase
 ├── hooks/useSupabaseTable.js    # hook genérico de leitura/escrita no banco
 └── components/
@@ -71,6 +70,7 @@ src/
     ├── StatusBadge.jsx
     ├── MetricCard.jsx
     └── Icons.jsx
+index.css                    # design system (cores, tipografia, componentes)
 ```
 
 ## Sobre segurança (importante)
